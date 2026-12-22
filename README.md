@@ -1,4 +1,4 @@
-# remote_command.inc
+# Remote Commands
 
 It is a command library that provides several functions and callbacks so your server no longer needs to rely on external plugins for command processing.
 
