@@ -1,5 +1,8 @@
 # Remote Commands
 
+Downloading:
+[RCMD.tar.gz] https://github.com/user-attachments/files/36697332/RCMD.tar.gz
+
 It is a command library that provides several functions and callbacks so your server no longer needs to rely on external plugins for command processing.
 
 1. `RCMD:` is a function used to define a command—simply place your code inside it. For example:
