@@ -1,7 +1,5 @@
 # Remote Commands
 
-[RCMD.tar.gz] https://github.com/user-attachments/files/36697332/RCMD.tar.gz
-
 It is a command library that provides several functions and callbacks so your server no longer needs to rely on external plugins for command processing.
 
 1. `RCMD:` is a function used to define a command—simply place your code inside it. For example:
@@ -35,3 +33,5 @@ You can place this either above or below the command without adding a semicolon 
 - Return Value:
   - `return 1;`: Indicates that the command has been handled, preventing the default SA-MP message (`Unknown command`) from appearing.
   - `return 0;`: Allows SA-MP to display the default `"SERVER: Unknown command."` message.
+
+[Downloading] https://github.com/user-attachments/files/36697332/RCMD.tar.gz
